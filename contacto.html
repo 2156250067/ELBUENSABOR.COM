@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>restaurante el buen sabor</title>
+    <link rel="stylesheet" type="text/css" href="stilos.CSS">
+
+</head>
+<body id="contenedor">
+    <header>
+        <section id="banner">
+
+        </section>
+
+        <iframe width="500" height="250" src="https://youtu.be/5w2g6QFBNDs?si=HUxJTh3dRyNQEtVz" 
+        title="Video de presentación del restaurante El Buen Sabor"
+        framerborder="0" allow="acelerometer;autoplay;clipboard-write;encrypted-media;gyroscape; pinture-in-pinture" allowfullscreen>
+    </iframe>
+<SEction id="logo">
+<img src="D:\PROYECTOELBUENSABOR.COM\LOGO.png" alt="logo restaurante" width="200" height="100">
+
+</SEction> 
+<section id="buscador1">
+
+</section>
+<header>
+    <nav>
+        <ul>
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="menu.html">NENU</a></li>
+            <li><a href="reservas.html">RESERVACION</a></li>
+            <li><a href="contacto.html">CONTACTO</a></li>
+            
+            
+</header>
+    
+<main>
+    <section id="contacto">
+        <h2>contacto</h2>
+        <p>pagina de contacto</p>
+        <main
+<div class="form-container"> 
+<h2>Formulario de Contacto</h2> 
+<form id="contactForm">
+<label for="name">Nombre:</label> 
+<input type="text" id="name" name="name" required>
+<label for="email">Correo Electrónico:</label>
+    <input type="email" id="email" name="email" required>
+    
+<label for="subject">celular:</label>
+<input type="text" id="subject" name="subject" required>
+    
+<label for="message" >Mensaje:</label> <textarea id="message" name="message" rows="
+4" required></textarea>
+    
+<button type="submit" >Enviar Mensaje</button> 
+</form> 
+    </div>
+<script> 
+document.getElementById("contactForm").addEventListener("submit",function(event) { event.preventDefault();
+                                                                                    
+const name = document.getElementById("name").value; 
+const email =document.getElementById("email").value; 
+const subject = document.getElementById("subject").value;
+const message = document.getElementById("message").value;
+alert(`Mensaje enviado:\nNombre: ${name}\nCorreo Electrónico: ${email}\nAsunto: ${subject}\nMensaje: ${message}`);
+
+// Aquí puedes agregar la lógica para enviar los datos a un servidor si es necesario 
+});
+</script>
+    

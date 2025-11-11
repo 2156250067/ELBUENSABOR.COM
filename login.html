@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title> Inicio de sesión</title>
+    <style>
+        body{
+            font-family: verdana,sans-serif;
+        }
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%; 
+            overflow: auto;
+            background-color: rgb(0,0,0);
+            background-color: rgba(0,0,0,0.4);
+        }
+        .modal-content {
+            background-color: #fefefe;
+            margin: 20% auto;
+            padding: 20%;
+            border: 3px solid #888;
+            width: 300px;
+            border-radius: 5px;
+        }
+        .close{
+            color:#aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+        }
+        .close:hover,
+        .close:focus{
+            color: black;
+            text-decoration: none;
+            cursor: pointer;
+        }
+        .link {
+            display: block;
+            margin: 10px;
+            color: blue;
+            text-decoration: underline;
+            cursor: pointer;
+        }
+        </style>
+</head>
+<body>
+    <h2>inicio de sesión</h2>
+
+    <!--Botón para abrir el modal-->
+    <button id="myBtn">Iniciar Sesión</button>
+
+<!--El modal-->
+<div id="myModal" class="modal">
+
+    <!--contenido del Modal-->
+</div class="modal-content">
+    <div class="close">&times;</span>
+    <h2>Iniciar Sesíon</h2>
+    <form>
+        <label for="username">Usuario:</label><br>
+        <input type="text" id="username" name="username" required><br><br>
+        <label for="password":>Contraseña:</label><br>
+        <input type="password" id="password" name="password" required><br><br>
+        <button type="submit" >Ingresar</button>
+    </form>
+    <span class="link" id="forgotPassword">Olvide mi Contraseña</span>
+    <span class="link" id="register">registrarse</span>
+</div>
+
+</div>
+<script>
+    // Obtener el modal
+    var modal = document.getElementById("myModal");
+    // Obtener el botón que abre el modal
+    var modal = document.getElementById("myBtn");
+    // Obtener el elemento <span> que cierra el modal
+    var span = document.getElementById("close");
+    // cuando el ususario hace clic en el botón, abre el modal
+    btn.onclick = function() {
+    
+    modal.style.display = "block";
+    }
+    // cuando el usuario hace clic en <span> (x), se cierra el modal
+        span.onclick = function(){
+            modal.style.display = "none";
+        }
+        // cuando el usuario hace clic en "olvide mi constraseña"
+        document.getElementById("forgotPassword").onclick = function(){
+            alert("Funcionalidad de recupecación de contraseña no implementada.");
+        }
+
+        // cuando el usuario clic en "registrarse"
+        document.getElementById("register").onclick = function(){
+            alert("Funcionalidad de registro aún no implementada.");
+        }
+
+        // Cuando el usuario hace clic en cualquier lugar fuera del modal, se cierra
+        window.onclik = function(event){
+            if(event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+
+</script>
+
+</body>
+</html>
+        

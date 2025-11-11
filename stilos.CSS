@@ -1,0 +1,210 @@
+*
+        *{  
+            margin: 0px;
+            padding: 0px; 
+        } 
+        html {
+            background-color: #74627d;
+    
+        }
+        body {
+            width: 750px;
+            height: 750px;
+            background-color: rgb(60, 5, 58);
+            margin: auto;   
+        }
+        header {
+        width: 750px;
+        height: 250px; 
+        background-color: rgb(58, 37, 77);
+        }
+        #index.html{
+            width: 500px;
+            height:250px ;
+            background-color: rgb(249, 72, 2);
+            float: right;
+        }
+        #menu.html{
+            width: 250px;
+            height: 125px;
+            background-color: rgb(21, 245, 253);
+        }
+        #reservas.html{
+            width: 250PX;
+            height: 125PX;
+            background-color: #74627d;
+            float: left;
+        }
+        #contacto.html{
+            width: 250px;
+            height: 125px;
+            background-color: rgb(249, 72, 2);
+            float: left;
+        }
+        #login.html{
+            width: 250px;
+            height: 125px;
+            background-color: rgb(249, 72, 2);
+            float: left;
+        }
+        nav{
+            height: 50px;
+            background-color: seagreen;
+            float: left;
+        }
+main{
+    height: 400px;
+    width: 750PX;
+    background-color: rebeccapurple;
+float: left;
+}
+footer{
+    height: 750px;
+    background-color: rgb(58, 37, 77);
+    float: left;
+}
+nav{
+    height: 50px;
+    background-color: royalblue;
+} 
+nav ul {
+    list-style: none;
+}
+nav ul li{ 
+    float: left;
+}
+nav a{
+    color: yellow;
+    text-decoration:none;
+    padding: 25px;
+    line-height: 50px;
+    font-family: verdana condensed;
+}
+#izquierda{
+    height: 400px;
+    width: 250px;
+    background-color: blanchedalmond;
+    float: left;
+
+}
+article{
+    width: 500px;
+    height: 400px;
+    background-color: rgb(249, 72, 2);
+    float: left;
+}
+#derecho{
+    height: 400px;
+    width: 100px;
+    background-color: blueviolet;
+
+}
+footer{
+    height: 50px;
+}
+
+#pie{
+height: 125px; 
+    font-family: Verdana, sans-serif;
+    margin: 0; 
+    padding: 0;
+    }
+    footer {
+background-color: #333; 
+    color: white; 
+    padding: 100px; 
+    text-align: center;
+    }
+    .contact-info {
+margin-bottom: 10px; 
+    } 
+    .social-media {
+    margin: 10px ;
+    } 
+    .social-media a { color: white;
+margin: 10px; /* Espacio entre íconos */ 
+    text-decoration: none; 
+    } 
+    .social-media a:hover {
+text-decoration: underline; /* Efecto al pasar el mouse */
+    } 
+    .address {
+    margin-bottom: 10px;
+    }
+.rights { 
+  font-size: 15px; /* Tamaño de fuente más pequeño para derechos reservados */ 
+    }
+
+    #menu{
+width: 750px; 
+        font-family: Verdana, sans-serif;
+        margin: 0;
+        padding: 20px; 
+        background-color: #f4f4f4;
+        border-radius: 5px;}
+    h2 {
+color: #333;
+}
+.menu-category { 
+        margin-bottom: 30px;
+} 
+.dish {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+    }
+.dish-name { 
+font-weight: bold;
+    } .dish-description { 
+    color: #666;
+    }
+    .dish-price {
+         color:#28a745; /* Color verde para el precio */
+        font-weight: bold; 
+    } 
+
+#contacto{
+    font-family: Verdana, sans-serif;
+        background-color: #f4f4f4;
+        margin: 0; 
+        padding: 20px;
+    }
+    .form-container { 
+        background-color: white;
+        padding: 20px;
+        border-radius: 5px; 
+        box-shadow: 00 10px rgba(0, 0, 0, 0.1); 
+        max-width: 500px;
+        margin:auto;
+    }
+h2 
+    { 
+        text-align: center;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="text-area"] { 
+width: 100%; 
+padding: 10px;
+margin: 10px 0;
+border: 1px solid #ccc;
+border-radius: 5px;
+}
+textarea {
+resize: vertical; /* Permite que el área de texto se
+ajuste verticalmente*/
+    }
+    button {
+        width: 100%;
+        padding: 10px;
+        background-color: #007bff;
+color: white;
+        border: none;
+        border-radius: 5px; 
+        cursor: pointer;
+    } 
+    button:hover {
+background-color: #0056b3;
+    } 
